@@ -1,4 +1,4 @@
-import 'package:notes_app/features/Home/Domain/notes_entity.dart';
+import 'package:notes_app/Features/HOME/Domain/notes_entity.dart';
 
 class NotesHomeStates {}
 

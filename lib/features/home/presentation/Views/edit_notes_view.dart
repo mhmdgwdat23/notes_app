@@ -11,16 +11,7 @@ class EditNotesView extends StatelessWidget {
       body: Container(
         margin: const EdgeInsets.all(20),
         padding: const EdgeInsets.all(20),
-        color: Colors.grey,
-        height: 250,
-        width: double.maxFinite,
-        child: InkWell(
-          highlightColor: Colors.transparent,
-          hoverColor: Colors.transparent,
-          borderRadius: BorderRadius.circular(20),
-          onTap: () {},
-          child: Text('Edit your notes here'),
-        ),
+        color: Colors.blue,
       ),
     );
   }

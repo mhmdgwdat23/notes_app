@@ -1,6 +1,6 @@
 class NotesEntity {
-  final String? title;
-  final String? content;
+  final String title;
+  final String content;
   final DateTime time = DateTime.now();
   NotesEntity({required this.title, required this.content});
 
@@ -8,7 +8,7 @@ class NotesEntity {
     if ((title != null) || (content != null)) {
       return NotesEntity(title: title!, content: content!);
     } else {
-      return NotesEntity(title: "", content: "");
+      return NotesEntity(title: "null", content: "null");
     }
   }
 }
