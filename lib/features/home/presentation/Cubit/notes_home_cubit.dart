@@ -1,6 +1,6 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:notes_app/Features/HOME/presentation/Cubit/notes_home_states.dart';
-import 'package:notes_app/Features/HOME/Domain/notes_entity.dart';
+import 'package:notes_app/features/home/Domain/notes_entity.dart';
+import 'package:notes_app/features/home/presentation/Cubit/notes_home_states.dart';
 
 class NotesHomeCubit extends Cubit<NotesHomeStates> {
   new() : super(EmptyNotesStates());
